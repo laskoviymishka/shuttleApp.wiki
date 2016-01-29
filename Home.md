@@ -1,1 +1,1 @@
-Welcome to the shuttleApp wiki!
+тут будет инструкции и прочее.
